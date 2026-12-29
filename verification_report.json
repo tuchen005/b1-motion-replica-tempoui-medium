@@ -1,0 +1,405 @@
+{
+  "check": "eval_rubric",
+  "task_id": "B1-MOTION-05354",
+  "problem_id": 14366,
+  "topic_slug": "tempoui-motion-replica-medium-05354",
+  "evaluated_at": "2026-12-29T06:40:36.957Z",
+  "total": 24,
+  "passed": 24,
+  "failed": 0,
+  "status": "PASS",
+  "criteria": [
+    {
+      "id": "V-01",
+      "category": "visual",
+      "title": "3-Timestamp Reference Pixel Fidelity (< 2.0%)",
+      "verdict": "PASS",
+      "detail": {
+        "t_0ms": 0,
+        "t_300ms": 0,
+        "t_600ms": 0
+      }
+    },
+    {
+      "id": "V-02",
+      "category": "visual",
+      "title": "Distinct Motion States Across Keyframes",
+      "verdict": "PASS",
+      "detail": {
+        "diff_0_to_300_pct": 3.5146,
+        "diff_300_to_600_pct": 1.8671
+      }
+    },
+    {
+      "id": "V-03",
+      "category": "visual",
+      "title": "Self-Hosted SIL OFL Typography Applied",
+      "verdict": "PASS",
+      "detail": {
+        "loaded": [
+          "Inter",
+          "IBM Plex Mono"
+        ],
+        "titleFont": "Inter, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+        "monoFont": "\"IBM Plex Mono\", ui-monospace, SFMono-Regular, Menlo, monospace"
+      }
+    },
+    {
+      "id": "V-04",
+      "category": "visual",
+      "title": "Design System Color Token Accuracy",
+      "verdict": "PASS",
+      "detail": {
+        "canvas": "rgb(247, 248, 250)",
+        "card": "rgb(255, 255, 255)",
+        "pill": "rgb(37, 99, 235)",
+        "idleBadge": "rgb(15, 23, 42)",
+        "verifiedBadge": "rgb(5, 150, 105)"
+      }
+    },
+    {
+      "id": "V-05",
+      "category": "visual",
+      "title": "Analytical Spring Waveform SVG & Playhead",
+      "verdict": "PASS",
+      "detail": {
+        "pathCount": 2,
+        "cx0": 28,
+        "cx600": 584
+      }
+    },
+    {
+      "id": "V-06",
+      "category": "visual",
+      "title": "Staggered 6-Tile Visual Wave Gradient",
+      "verdict": "PASS",
+      "detail": {
+        "op200": [
+          0.9871,
+          0.9563,
+          0.8761,
+          0.6805,
+          0.2645,
+          0
+        ],
+        "op600": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "id": "V-07",
+      "category": "visual",
+      "title": "Shared-Element Detail Crossfade Visibility",
+      "verdict": "PASS",
+      "detail": {
+        "detailOpacity0": 0,
+        "detailOpacity600": 1
+      }
+    },
+    {
+      "id": "V-08",
+      "category": "visual",
+      "title": "Reference Overlay Diff & 12-Col Grid Guides",
+      "verdict": "PASS",
+      "detail": {
+        "src": "/ref_t600.png",
+        "blend": "difference",
+        "opacity": 0.5,
+        "cols": 12
+      }
+    },
+    {
+      "id": "F-01",
+      "category": "functional",
+      "title": "Master Timeline Scrubber Arbitrary Seeking",
+      "verdict": "PASS",
+      "detail": {
+        "readout": "t = 250 ms"
+      }
+    },
+    {
+      "id": "F-02",
+      "category": "functional",
+      "title": "Keyframe Jump Buttons Exact Seeking",
+      "verdict": "PASS",
+      "detail": [
+        {
+          "kf": 0,
+          "ok": true
+        },
+        {
+          "kf": 200,
+          "ok": true
+        },
+        {
+          "kf": 300,
+          "ok": true
+        },
+        {
+          "kf": 400,
+          "ok": true
+        },
+        {
+          "kf": 600,
+          "ok": true
+        }
+      ]
+    },
+    {
+      "id": "F-03",
+      "category": "functional",
+      "title": "Play / Pause / Reset Playback Lifecycle",
+      "verdict": "PASS",
+      "detail": {
+        "afterPlay": 233.2,
+        "afterPause": 233.2,
+        "afterReset": 0
+      }
+    },
+    {
+      "id": "F-04",
+      "category": "functional",
+      "title": "0.25x vs 1x Slow-Motion Playback Speed",
+      "verdict": "PASS",
+      "detail": {
+        "dt1x": 266.5,
+        "dt025x": 66.9,
+        "ratio": 0.251
+      }
+    },
+    {
+      "id": "F-05",
+      "category": "functional",
+      "title": "Interactive Segment Click Spring Transition",
+      "verdict": "PASS",
+      "detail": {
+        "toIdx": 3,
+        "localX": 460.39,
+        "timeMs": 600
+      }
+    },
+    {
+      "id": "F-06",
+      "category": "functional",
+      "title": "Interactive Shared-Element Expand/Collapse Toggle",
+      "verdict": "PASS",
+      "detail": {
+        "beforeMorphW": 606.1,
+        "afterMorphW": 287.8
+      }
+    },
+    {
+      "id": "F-07",
+      "category": "functional",
+      "title": "Action Progress Badge 3-Phase State Machine",
+      "verdict": "PASS",
+      "detail": {
+        "b0": "Deploy Spec",
+        "b300": "Validating 72%",
+        "b600": "Verified",
+        "bReset": "Deploy Spec"
+      }
+    },
+    {
+      "id": "F-08",
+      "category": "functional",
+      "title": "Reduced Motion Zero-Overshoot Snap Mode",
+      "verdict": "PASS",
+      "detail": {
+        "ariaPressed": "true",
+        "overshoot": 0,
+        "pillX": 308
+      }
+    },
+    {
+      "id": "Q-01",
+      "category": "quantitative",
+      "title": "Analytical Spring Pill X Accuracy (<= 2px)",
+      "verdict": "PASS",
+      "detail": {
+        "t_0ms": {
+          "measured": 4,
+          "expected": 4,
+          "absErr": 0
+        },
+        "t_200ms": {
+          "measured": 331.33,
+          "expected": 331.33,
+          "absErr": 0
+        },
+        "t_300ms": {
+          "measured": 326.32,
+          "expected": 326.32,
+          "absErr": 0
+        },
+        "t_400ms": {
+          "measured": 307.91,
+          "expected": 307.91,
+          "absErr": 0
+        },
+        "t_600ms": {
+          "measured": 307.6,
+          "expected": 307.6,
+          "absErr": 0
+        }
+      }
+    },
+    {
+      "id": "Q-02",
+      "category": "quantitative",
+      "title": "Quantified Spring Overshoot at t=200ms",
+      "verdict": "PASS",
+      "detail": {
+        "normalX200": 331.33,
+        "normalOvershoot": 23.33,
+        "reducedX200": 308
+      }
+    },
+    {
+      "id": "Q-03",
+      "category": "quantitative",
+      "title": "Stagger 6-Tile Bezier Trajectory Accuracy",
+      "verdict": "PASS",
+      "detail": {
+        "maxTileOpErr": 0,
+        "maxTileYErr": 0
+      }
+    },
+    {
+      "id": "Q-04",
+      "category": "quantitative",
+      "title": "Shared-Element Morph Bounding-Box Accuracy (<= 2px)",
+      "verdict": "PASS",
+      "detail": {
+        "t_0ms": {
+          "measured": {
+            "left": 16,
+            "top": 64,
+            "width": 288,
+            "height": 136
+          },
+          "expected": {
+            "left": 16,
+            "top": 64,
+            "width": 288,
+            "height": 136
+          },
+          "maxErr": 0
+        },
+        "t_300ms": {
+          "measured": {
+            "left": 12,
+            "top": 8.08,
+            "width": 605.53,
+            "height": 251.83
+          },
+          "expected": {
+            "left": 12.01,
+            "top": 8.08,
+            "width": 605.54,
+            "height": 251.83
+          },
+          "maxErr": 0.01
+        },
+        "t_600ms": {
+          "measured": {
+            "left": 12,
+            "top": 7.97,
+            "width": 606.14,
+            "height": 252.05
+          },
+          "expected": {
+            "left": 12,
+            "top": 7.97,
+            "width": 606.15,
+            "height": 252.05
+          },
+          "maxErr": 0.01
+        }
+      }
+    },
+    {
+      "id": "Q-05",
+      "category": "quantitative",
+      "title": "Action Badge Width Interpolation Accuracy (<= 2px)",
+      "verdict": "PASS",
+      "detail": {
+        "t_0ms": {
+          "measured": 172,
+          "expected": 172,
+          "absErr": 0
+        },
+        "t_300ms": {
+          "measured": 248,
+          "expected": 248,
+          "absErr": 0
+        },
+        "t_600ms": {
+          "measured": 200,
+          "expected": 200,
+          "absErr": 0
+        }
+      }
+    },
+    {
+      "id": "Q-06",
+      "category": "quantitative",
+      "title": "6 Primary Layout Region Geometry Accuracy (<= 2px)",
+      "verdict": "PASS",
+      "detail": {
+        "masthead": {
+          "maxErr": 0,
+          "ok": true
+        },
+        "timeline-bar": {
+          "maxErr": 0,
+          "ok": true
+        },
+        "scene-segmented": {
+          "maxErr": 0,
+          "ok": true
+        },
+        "scene-stagger": {
+          "maxErr": 0,
+          "ok": true
+        },
+        "scene-morph": {
+          "maxErr": 0,
+          "ok": true
+        },
+        "scene-badge": {
+          "maxErr": 0,
+          "ok": true
+        }
+      }
+    },
+    {
+      "id": "Q-07",
+      "category": "quantitative",
+      "title": "Zero Viewport Overflow & Zero Runtime Errors",
+      "verdict": "PASS",
+      "detail": {
+        "scrollWidth": 1440,
+        "scrollHeight": 900,
+        "consoleErrors": 0,
+        "pageErrors": 0
+      }
+    },
+    {
+      "id": "Q-08",
+      "category": "quantitative",
+      "title": "100% Offline Purity (0 External Requests, 0 HTTP >= 400)",
+      "verdict": "PASS",
+      "detail": {
+        "externalRequests": 0,
+        "httpErrors": 0
+      }
+    }
+  ]
+}

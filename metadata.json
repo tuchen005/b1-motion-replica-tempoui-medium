@@ -1,0 +1,41 @@
+{
+  "schema_version": "1.0.0",
+  "benchmark_track": "B1 Visual Coding",
+  "category": "参考设计复刻 · 动效复刻",
+  "scenario": "动效复刻",
+  "task_type": "Visual Coding 参考设计复刻",
+  "difficulty": "中等",
+  "problem_id": 14366,
+  "series_item_code": "#05354",
+  "topic_slug": "tempoui-motion-replica-medium-05354",
+  "project_name": "TempoUI Deck",
+  "license": "MIT",
+  "ai_training_and_modification_allowed": true,
+  "series_non_overlap_audit": [
+    {
+      "compared_against": "b1-08-solstice-design-replica",
+      "prior_problem_id": 8231,
+      "prior_topic_slug": "solstice-arch-portfolio-design-replica",
+      "domain_overlap": "NONE (static architectural portfolio vs deterministic 4-scene analytical UI motion & spring physics replica)",
+      "shared_code_or_assets": 0
+    }
+  ],
+  "uniqueness_sha256_manifest": {
+    "prompt/r1_spring_and_stagger_replica.md": "cfde15d77bdbe2ebbf4197a696f630c62880ac240246961a706fb8d91a847c51",
+    "prompt/r2_scrubber_and_accessibility.md": "70014a09be4cee5f471b2483215e93140a73c0fc2e1fb42b8bb38d89029a3914",
+    "inputs/motion_curves.json": "05e8083fd1c1a13b2dcf9bad9b2255e2ee41b1412b4efade701ce16bb5f33439",
+    "inputs/keyframes_10layers.svg": "d9404d5eab5dc447fc48b243e7620f490fd25c32750813ce9a0011ae6c29b40f",
+    "inputs/ref_t0.png": "a57698ddc086f7387cc84b8b40aec3aa284e3d25db3c2d62aea75bc8df6a4458",
+    "inputs/ref_t300.png": "79fb2fd8b7238dfdeb39d3abb762f8082d0baf42942cee9098a41b22631b7c9d",
+    "inputs/ref_t600.png": "820553fe8fc4d8528962814729c7f1f0ddcd336556eb1d0278a49c913add18c8",
+    "solution/src/motion/physics.ts": "c9a2c97b6cdae013cb941ec2575c2c1c83c147debb028aad7f63eebb7410290e",
+    "solution/src/motion/useTimeline.ts": "f8cbe442c13b6fad173d7344abd37104175e2de38c685bc3c1af20eabf7c9ca5",
+    "solution/src/App.tsx": "fb46bb23c602a9caea4f22811331e6e74d0e49109b37696e9cd5484703d40d30",
+    "solution/src/components/SegmentedControl.tsx": "f9cf593e4b46d943add322ed947c1124362da0817cacce8aba1b0b1a6169f479",
+    "solution/src/components/StaggerDeck.tsx": "02bdaa096e6922decacd9a4af5cca3832318e233fe260d509ff78131ad3a3297",
+    "solution/src/components/SharedMorphSheet.tsx": "3758a57a3b3ebb726c55f66ee239221da17448e951a5ce0d408ddd5cb255020c",
+    "solution/src/components/MorphActionBadge.tsx": "208c2b87750a98420daee6f1a43466f26fb727c7af696201642d33cf4c49ab20",
+    "rubric/rubric.json": "23739ef3579519c8a3d4427f5623589266bec2957793ad91a5019dfb58587bfb",
+    "PROVENANCE_AND_LICENSE.md": "8c2fa36082228675ac0a35e9f54a8d73d9d7868f9d7b173cea8afb30c9467329"
+  }
+}

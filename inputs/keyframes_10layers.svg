@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="900" viewBox="0 0 1440 900">
+  <title>TempoUI Deck — 10-Layer Motion Keyframe Reference Artboard</title>
+  <g id="layer-01-canvas-backdrop">
+    <rect x="0" y="0" width="1440" height="900" fill="#F7F8FA" />
+  </g>
+  <g id="layer-02-12col-guides" opacity="0.22">
+    <rect x="32" y="0" width="96.33" height="900" fill="#2563EB" opacity="0.08" />
+    <rect x="148.32999999999998" y="0" width="96.33" height="900" fill="#2563EB" opacity="0.08" />
+    <rect x="264.65999999999997" y="0" width="96.33" height="900" fill="#2563EB" opacity="0.08" />
+    <rect x="380.99" y="0" width="96.33" height="900" fill="#2563EB" opacity="0.08" />
+    <rect x="497.32" y="0" width="96.33" height="900" fill="#2563EB" opacity="0.08" />
+    <rect x="613.65" y="0" width="96.33" height="900" fill="#2563EB" opacity="0.08" />
+    <rect x="729.98" y="0" width="96.33" height="900" fill="#2563EB" opacity="0.08" />
+    <rect x="846.31" y="0" width="96.33" height="900" fill="#2563EB" opacity="0.08" />
+    <rect x="962.64" y="0" width="96.33" height="900" fill="#2563EB" opacity="0.08" />
+    <rect x="1078.97" y="0" width="96.33" height="900" fill="#2563EB" opacity="0.08" />
+    <rect x="1195.3" y="0" width="96.33" height="900" fill="#2563EB" opacity="0.08" />
+    <rect x="1311.6299999999999" y="0" width="96.33" height="900" fill="#2563EB" opacity="0.08" />
+  </g>
+  <g id="layer-03-masthead-shell">
+    <rect x="0" y="0" width="1440" height="64" fill="#FFFFFF" stroke="#E2E8F0" />
+    <rect x="32" y="16" width="32" height="32" rx="8" fill="#0F172A" />
+    <text x="76" y="38" font-family="Inter, sans-serif" font-size="16" font-weight="700" fill="#0F172A">TempoUI Deck</text>
+    <text x="206" y="37" font-family="IBM Plex Mono, monospace" font-size="11" fill="#2563EB">B1 Motion Spec · #05354</text>
+  </g>
+  <g id="layer-04-timeline-scrubber">
+    <rect x="32" y="76" width="1376" height="60" rx="12" fill="#FFFFFF" stroke="#E2E8F0" />
+    <rect x="50" y="89" width="82" height="34" rx="8" fill="#2563EB" />
+    <line x1="290" y1="106" x2="960" y2="106" stroke="#CBD5E1" stroke-width="6" stroke-linecap="round" />
+    <circle cx="625" cy="106" r="8" fill="#2563EB" />
+    <text x="1290" y="111" font-family="IBM Plex Mono, monospace" font-size="12" fill="#0F172A">t = 0..600 ms</text>
+  </g>
+  <g id="layer-05-scene-containers">
+    <rect x="32" y="152" width="678" height="350" rx="14" fill="#FFFFFF" stroke="#E2E8F0" />
+    <rect x="730" y="152" width="678" height="350" rx="14" fill="#FFFFFF" stroke="#E2E8F0" />
+    <rect x="32" y="522" width="678" height="350" rx="14" fill="#FFFFFF" stroke="#E2E8F0" />
+    <rect x="730" y="522" width="678" height="350" rx="14" fill="#FFFFFF" stroke="#E2E8F0" />
+  </g>
+  <g id="layer-06-spring-segmented-keyframes">
+    <rect x="56" y="206" width="616" height="52" rx="12" fill="#F1F5F9" stroke="#E2E8F0" />
+    <rect x="60" y="210" width="152" height="44" rx="9" fill="none" stroke="#94A3B8" stroke-dasharray="4 3" />
+    <rect x="387.4" y="210" width="152" height="44" rx="9" fill="#D97706" opacity="0.22" stroke="#D97706" stroke-dasharray="3 2" />
+    <rect x="364" y="210" width="152" height="44" rx="9" fill="#2563EB" />
+    <polyline points="84.0,468.0 93.3,467.1 102.7,464.6 112.0,460.9 121.3,456.2 130.7,450.9 140.0,445.3 149.3,439.4 158.7,433.6 168.0,427.9 177.3,422.5 186.7,417.5 196.0,412.9 205.3,408.7 214.7,405.0 224.0,401.8 233.3,399.1 242.7,396.9 252.0,395.1 261.3,393.7 270.7,392.6 280.0,391.9 289.3,391.5 298.7,391.3 308.0,391.3 317.3,391.5 326.7,391.8 336.0,392.2 345.3,392.7 354.7,393.2 364.0,393.8 373.3,394.3 382.7,394.9 392.0,395.4 401.3,395.9 410.7,396.4 420.0,396.8 429.3,397.2 438.7,397.5 448.0,397.8 457.3,398.0 466.7,398.2 476.0,398.4 485.3,398.5 494.7,398.6 504.0,398.6 513.3,398.6 522.7,398.6 532.0,398.6 541.3,398.6 550.7,398.6 560.0,398.5 569.3,398.5 578.7,398.4 588.0,398.4 597.3,398.3 606.7,398.3 616.0,398.2 625.3,398.2 634.7,398.1 644.0,398.1" fill="none" stroke="#2563EB" stroke-width="2.2" />
+    <line x1="84" y1="398" x2="644" y2="398" stroke="#94A3B8" stroke-dasharray="4 4" />
+  </g>
+  <g id="layer-07-stagger-deck-keyframes">
+    <rect x="754" y="208" width="202" height="124" rx="10" fill="none" stroke="#CBD5E1" stroke-dasharray="4 3" />
+    <rect x="754" y="228" width="202" height="124" rx="10" fill="#FFFFFF" stroke="#2563EB" opacity="0.35" />
+    <rect x="968" y="208" width="202" height="124" rx="10" fill="none" stroke="#CBD5E1" stroke-dasharray="4 3" />
+    <rect x="968" y="224" width="202" height="124" rx="10" fill="#FFFFFF" stroke="#2563EB" opacity="0.47" />
+    <rect x="1182" y="208" width="202" height="124" rx="10" fill="none" stroke="#CBD5E1" stroke-dasharray="4 3" />
+    <rect x="1182" y="220" width="202" height="124" rx="10" fill="#FFFFFF" stroke="#2563EB" opacity="0.59" />
+    <rect x="754" y="344" width="202" height="124" rx="10" fill="none" stroke="#CBD5E1" stroke-dasharray="4 3" />
+    <rect x="754" y="352" width="202" height="124" rx="10" fill="#FFFFFF" stroke="#2563EB" opacity="0.71" />
+    <rect x="968" y="344" width="202" height="124" rx="10" fill="none" stroke="#CBD5E1" stroke-dasharray="4 3" />
+    <rect x="968" y="348" width="202" height="124" rx="10" fill="#FFFFFF" stroke="#2563EB" opacity="0.83" />
+    <rect x="1182" y="344" width="202" height="124" rx="10" fill="none" stroke="#CBD5E1" stroke-dasharray="4 3" />
+    <rect x="1182" y="344" width="202" height="124" rx="10" fill="#FFFFFF" stroke="#2563EB" opacity="0.95" />
+  </g>
+  <g id="layer-08-shared-morph-keyframes">
+    <rect x="56" y="578" width="630" height="268" rx="10" fill="#FAFBFD" stroke="#E2E8F0" />
+    <rect x="72" y="642" width="288" height="136" rx="16" fill="none" stroke="#94A3B8" stroke-dasharray="5 4" />
+    <rect x="68" y="586" width="606" height="252" rx="20" fill="#FFFFFF" stroke="#2563EB" stroke-width="1.5" />
+  </g>
+  <g id="layer-09-progress-badge-keyframes">
+    <rect x="754" y="578" width="630" height="268" rx="10" fill="#FAFBFD" stroke="#E2E8F0" />
+    <rect x="983" y="622" width="172" height="52" rx="26" fill="#0F172A" opacity="0.28" />
+    <rect x="945" y="684" width="248" height="52" rx="26" fill="#2563EB" opacity="0.55" />
+    <rect x="969" y="746" width="200" height="52" rx="26" fill="#059669" />
+  </g>
+  <g id="layer-10-motion-annotations">
+    <text x="56" y="190" font-family="IBM Plex Mono, monospace" font-size="11" fill="#475569">01 Spring k=280 c=20 (overshoot +23.4px @ 200ms)</text>
+    <text x="754" y="190" font-family="IBM Plex Mono, monospace" font-size="11" fill="#475569">02 Stagger 45ms x 6 · cubic-bezier(0.22,1,0.36,1)</text>
+    <text x="56" y="560" font-family="IBM Plex Mono, monospace" font-size="11" fill="#475569">03 Shared Morph 288x136 -&gt; 606x252 (k=240 c=26)</text>
+    <text x="754" y="560" font-family="IBM Plex Mono, monospace" font-size="11" fill="#475569">04 Badge 172px -&gt; 248px -&gt; 200px (#0F172A-&gt;#2563EB-&gt;#059669)</text>
+  </g>
+</svg>

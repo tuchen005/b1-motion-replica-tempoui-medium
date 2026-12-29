@@ -1,0 +1,178 @@
+{
+  "rubric_version": "1.0.0",
+  "task_id": "B1-MOTION-05354",
+  "problem_id": 14366,
+  "topic_slug": "tempoui-motion-replica-medium-05354",
+  "total_criteria": 24,
+  "pass_policy": "ALL 24 binary criteria must evaluate to YES (PASS).",
+  "criteria": [
+    {
+      "id": "V-01",
+      "category": "visual",
+      "title": "3-Timestamp Reference Pixel Fidelity (< 2.0%)",
+      "condition": "1440x900 headless Chromium screenshots at t=0ms, t=300ms, and t=600ms each have pixelmatch(threshold=0.1) mismatch < 2.0% against inputs/ref_t0.png, inputs/ref_t300.png, and inputs/ref_t600.png.",
+      "expected": "YES"
+    },
+    {
+      "id": "V-02",
+      "category": "visual",
+      "title": "Distinct Motion States Across Keyframes",
+      "condition": "Pairwise pixelmatch difference between t=0ms and t=300ms exceeds 1.5% and between t=300ms and t=600ms exceeds 1.0%, confirming non-static visual evolution across all 4 scenes.",
+      "expected": "YES"
+    },
+    {
+      "id": "V-03",
+      "category": "visual",
+      "title": "Self-Hosted SIL OFL Typography Applied",
+      "condition": "Bundled Inter and IBM Plex Mono font families are loaded via document.fonts and applied to headings and telemetry readouts.",
+      "expected": "YES"
+    },
+    {
+      "id": "V-04",
+      "category": "visual",
+      "title": "Design System Color Token Accuracy",
+      "condition": "Computed RGB colors for canvas (#F7F8FA), card surface (#FFFFFF), active pill (#2563EB), idle badge (#0F172A), and verified badge (#059669) match spec within <= 2 RGB units.",
+      "expected": "YES"
+    },
+    {
+      "id": "V-05",
+      "category": "visual",
+      "title": "Analytical Spring Waveform SVG & Playhead",
+      "condition": "Scene 1 renders SVG curve path, dashed 1.0 line, overshoot band, and a playhead circle whose cx strictly advances between t=0ms and t=600ms.",
+      "expected": "YES"
+    },
+    {
+      "id": "V-06",
+      "category": "visual",
+      "title": "Staggered 6-Tile Visual Wave Gradient",
+      "condition": "At t=200ms, tile opacities decrease monotonically across the stagger wave (tile0 > tile3 > tile5 == 0); at t=600ms, all 6 tiles render at opacity 1.0.",
+      "expected": "YES"
+    },
+    {
+      "id": "V-07",
+      "category": "visual",
+      "title": "Shared-Element Detail Crossfade Visibility",
+      "condition": "morph-detail panel opacity transitions cleanly from 0.0 at t=0ms to 1.0 at t=600ms as the surface expands from card to detail sheet.",
+      "expected": "YES"
+    },
+    {
+      "id": "V-08",
+      "category": "visual",
+      "title": "Reference Overlay Diff & 12-Col Grid Guides",
+      "condition": "Setting overlay opacity > 0 renders /ref_t*.png; toggling Diff sets mix-blend-mode: difference; toggling 12-Col Grid renders 12 column guide bars.",
+      "expected": "YES"
+    },
+    {
+      "id": "F-01",
+      "category": "functional",
+      "title": "Master Timeline Scrubber Arbitrary Seeking",
+      "condition": "Setting timeline-scrubber to 250ms immediately updates time-readout to 't = 250 ms' and synchronizes all 4 scenes deterministically.",
+      "expected": "YES"
+    },
+    {
+      "id": "F-02",
+      "category": "functional",
+      "title": "Keyframe Jump Buttons Exact Seeking",
+      "condition": "Clicking jump-0, jump-200, jump-300, jump-400, and jump-600 seeks directly to each exact timestamp and highlights the active button.",
+      "expected": "YES"
+    },
+    {
+      "id": "F-03",
+      "category": "functional",
+      "title": "Play / Pause / Reset Playback Lifecycle",
+      "condition": "Clicking Play advances timeMs via requestAnimationFrame, clicking Pause halts time progression, and clicking Reset restores timeMs to 0.",
+      "expected": "YES"
+    },
+    {
+      "id": "F-04",
+      "category": "functional",
+      "title": "0.25x vs 1x Slow-Motion Playback Speed",
+      "condition": "Selecting 0.25x speed yields measurably slower elapsed timeline progression than 1x speed over an equal wall-clock interval (ratio < 0.55).",
+      "expected": "YES"
+    },
+    {
+      "id": "F-05",
+      "category": "functional",
+      "title": "Interactive Segment Click Spring Transition",
+      "condition": "Clicking Segment 4 (Export) or Segment 3 (Tokens) updates target segment, animates the pill along the damped spring curve, and settles on the clicked slot.",
+      "expected": "YES"
+    },
+    {
+      "id": "F-06",
+      "category": "functional",
+      "title": "Interactive Shared-Element Expand/Collapse Toggle",
+      "condition": "Clicking morph-toggle reverses expansion state and morphs the surface smoothly between collapsed card and expanded detail sheet.",
+      "expected": "YES"
+    },
+    {
+      "id": "F-07",
+      "category": "functional",
+      "title": "Action Progress Badge 3-Phase State Machine",
+      "condition": "Progressing 0 -> 300 -> 600ms transitions action-badge cleanly through 'Deploy Spec' (idle), 'Validating XX%' (validating), and 'Verified' (verified); clicking at 600ms resets to idle.",
+      "expected": "YES"
+    },
+    {
+      "id": "F-08",
+      "category": "functional",
+      "title": "Reduced Motion Zero-Overshoot Snap Mode",
+      "condition": "Enabling Reduced Motion toggle sets aria-pressed=true, eliminates spring overshoot (overshoot_px === 0 at t=200ms), and snaps all scenes cleanly to target states.",
+      "expected": "YES"
+    },
+    {
+      "id": "Q-01",
+      "category": "quantitative",
+      "title": "Analytical Spring Pill X Accuracy (<= 2px)",
+      "condition": "Measured seg-pill x relative to seg-track matches inputs/motion_curves.json analytical spring positions within <= 2.0px at t=0, 200, 300, 400, and 600ms.",
+      "expected": "YES"
+    },
+    {
+      "id": "Q-02",
+      "category": "quantitative",
+      "title": "Quantified Spring Overshoot at t=200ms",
+      "condition": "At t=200ms in normal mode, measured pill x exceeds target 308px by >= 18px (~+23.4px); under Reduced Motion at t=200ms, overshoot is exactly 0px (|x - 308| <= 1px).",
+      "expected": "YES"
+    },
+    {
+      "id": "Q-03",
+      "category": "quantitative",
+      "title": "Stagger 6-Tile Bezier Trajectory Accuracy",
+      "condition": "At t=200ms and t=300ms, all 6 tiles match analytical cubic-bezier(0.22,1,0.36,1) opacity (<= 0.03) and translateY (<= 2.0px) values in inputs/motion_curves.json.",
+      "expected": "YES"
+    },
+    {
+      "id": "Q-04",
+      "category": "quantitative",
+      "title": "Shared-Element Morph Bounding-Box Accuracy (<= 2px)",
+      "condition": "Measured morph-surface getBoundingClientRect() (left, top relative to stage, width, height) matches inputs/motion_curves.json within <= 2.0px at t=0, 300, and 600ms.",
+      "expected": "YES"
+    },
+    {
+      "id": "Q-05",
+      "category": "quantitative",
+      "title": "Action Badge Width Interpolation Accuracy (<= 2px)",
+      "condition": "Measured action-badge width matches 172px (t=0ms), 248px (t=300ms), and 200px (t=600ms) within <= 2.0px.",
+      "expected": "YES"
+    },
+    {
+      "id": "Q-06",
+      "category": "quantitative",
+      "title": "6 Primary Layout Region Geometry Accuracy (<= 2px)",
+      "condition": "All 6 top-level layout regions (masthead, timeline-bar, 4 scene cards) match inputs/motion_curves.json#layout_boxes getBoundingClientRect() within <= 2.0px.",
+      "expected": "YES"
+    },
+    {
+      "id": "Q-07",
+      "category": "quantitative",
+      "title": "Zero Viewport Overflow & Zero Runtime Errors",
+      "condition": "At 1440x900, documentElement scrollWidth <= 1440, scrollHeight <= 900, console.error count == 0, and uncaught pageerror count == 0.",
+      "expected": "YES"
+    },
+    {
+      "id": "Q-08",
+      "category": "quantitative",
+      "title": "100% Offline Purity (0 External Requests, 0 HTTP >= 400)",
+      "condition": "Zero network requests leave 127.0.0.1 and zero responses return HTTP status >= 400 across initial render, scrubbing, and reference overlay checks.",
+      "expected": "YES"
+    }
+  ]
+}

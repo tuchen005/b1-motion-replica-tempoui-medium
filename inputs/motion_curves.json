@@ -1,0 +1,543 @@
+{
+  "spec_version": "1.0.0",
+  "project": "TempoUI Deck",
+  "problem_id": 14366,
+  "topic_slug": "tempoui-motion-replica-medium-05354",
+  "viewport": {
+    "width": 1440,
+    "height": 900
+  },
+  "duration_ms": 600,
+  "tokens": {
+    "colors": {
+      "canvas_bg": "#F7F8FA",
+      "surface_bg": "#FFFFFF",
+      "border_default": "#E2E8F0",
+      "ink_primary": "#0F172A",
+      "ink_secondary": "#475569",
+      "accent_cobalt": "#2563EB",
+      "accent_amber": "#D97706",
+      "accent_emerald": "#059669"
+    },
+    "fonts": {
+      "sans": "Inter",
+      "mono": "IBM Plex Mono"
+    }
+  },
+  "layout_boxes": {
+    "masthead": {
+      "x": 0,
+      "y": 0,
+      "w": 1440,
+      "h": 64
+    },
+    "timeline-bar": {
+      "x": 32,
+      "y": 76,
+      "w": 1376,
+      "h": 60
+    },
+    "scene-segmented": {
+      "x": 32,
+      "y": 152,
+      "w": 678,
+      "h": 350
+    },
+    "scene-stagger": {
+      "x": 730,
+      "y": 152,
+      "w": 678,
+      "h": 350
+    },
+    "scene-morph": {
+      "x": 32,
+      "y": 522,
+      "w": 678,
+      "h": 350
+    },
+    "scene-badge": {
+      "x": 730,
+      "y": 522,
+      "w": 678,
+      "h": 350
+    }
+  },
+  "curves": {
+    "segmented_pill": {
+      "type": "damped_spring",
+      "stiffness": 280,
+      "damping": 20,
+      "mass": 1,
+      "start_x_local": 4,
+      "target_x_local": 308,
+      "keyframes": {
+        "t_0ms": {
+          "t_ms": 0,
+          "progress": 0,
+          "pill_x_local": 4,
+          "overshoot_px": 0,
+          "velocity_px_s": 0
+        },
+        "t_200ms": {
+          "t_ms": 200,
+          "progress": 1.0767,
+          "pill_x_local": 331.33,
+          "overshoot_px": 23.33,
+          "velocity_px_s": 379.9
+        },
+        "t_300ms": {
+          "t_ms": 300,
+          "progress": 1.0603,
+          "pill_x_local": 326.32,
+          "overshoot_px": 18.32,
+          "velocity_px_s": -244.1
+        },
+        "t_400ms": {
+          "t_ms": 400,
+          "progress": 0.9997,
+          "pill_x_local": 307.91,
+          "overshoot_px": 0,
+          "velocity_px_s": -92.2
+        },
+        "t_600ms": {
+          "t_ms": 600,
+          "progress": 0.9987,
+          "pill_x_local": 307.6,
+          "overshoot_px": 0,
+          "velocity_px_s": 15.4
+        }
+      }
+    },
+    "stagger_deck": {
+      "type": "cubic_bezier",
+      "control_points": [
+        0.22,
+        1,
+        0.36,
+        1
+      ],
+      "tile_count": 6,
+      "delay_per_tile_ms": 45,
+      "tile_duration_ms": 320,
+      "start_translate_y_px": 28,
+      "start_scale": 0.94,
+      "keyframes": {
+        "t_0ms": [
+          {
+            "index": 0,
+            "delay_ms": 0,
+            "eased": 0,
+            "translate_y_px": 28,
+            "scale": 0.94,
+            "opacity": 0
+          },
+          {
+            "index": 1,
+            "delay_ms": 45,
+            "eased": 0,
+            "translate_y_px": 28,
+            "scale": 0.94,
+            "opacity": 0
+          },
+          {
+            "index": 2,
+            "delay_ms": 90,
+            "eased": 0,
+            "translate_y_px": 28,
+            "scale": 0.94,
+            "opacity": 0
+          },
+          {
+            "index": 3,
+            "delay_ms": 135,
+            "eased": 0,
+            "translate_y_px": 28,
+            "scale": 0.94,
+            "opacity": 0
+          },
+          {
+            "index": 4,
+            "delay_ms": 180,
+            "eased": 0,
+            "translate_y_px": 28,
+            "scale": 0.94,
+            "opacity": 0
+          },
+          {
+            "index": 5,
+            "delay_ms": 225,
+            "eased": 0,
+            "translate_y_px": 28,
+            "scale": 0.94,
+            "opacity": 0
+          }
+        ],
+        "t_200ms": [
+          {
+            "index": 0,
+            "delay_ms": 0,
+            "eased": 0.9871,
+            "translate_y_px": 0.36,
+            "scale": 0.9992,
+            "opacity": 0.9871
+          },
+          {
+            "index": 1,
+            "delay_ms": 45,
+            "eased": 0.9563,
+            "translate_y_px": 1.22,
+            "scale": 0.9974,
+            "opacity": 0.9563
+          },
+          {
+            "index": 2,
+            "delay_ms": 90,
+            "eased": 0.8761,
+            "translate_y_px": 3.47,
+            "scale": 0.9926,
+            "opacity": 0.8761
+          },
+          {
+            "index": 3,
+            "delay_ms": 135,
+            "eased": 0.6805,
+            "translate_y_px": 8.95,
+            "scale": 0.9808,
+            "opacity": 0.6805
+          },
+          {
+            "index": 4,
+            "delay_ms": 180,
+            "eased": 0.2645,
+            "translate_y_px": 20.59,
+            "scale": 0.9559,
+            "opacity": 0.2645
+          },
+          {
+            "index": 5,
+            "delay_ms": 225,
+            "eased": 0,
+            "translate_y_px": 28,
+            "scale": 0.94,
+            "opacity": 0
+          }
+        ],
+        "t_300ms": [
+          {
+            "index": 0,
+            "delay_ms": 0,
+            "eased": 1,
+            "translate_y_px": 0,
+            "scale": 1,
+            "opacity": 1
+          },
+          {
+            "index": 1,
+            "delay_ms": 45,
+            "eased": 0.9984,
+            "translate_y_px": 0.04,
+            "scale": 0.9999,
+            "opacity": 0.9984
+          },
+          {
+            "index": 2,
+            "delay_ms": 90,
+            "eased": 0.9906,
+            "translate_y_px": 0.26,
+            "scale": 0.9994,
+            "opacity": 0.9906
+          },
+          {
+            "index": 3,
+            "delay_ms": 135,
+            "eased": 0.966,
+            "translate_y_px": 0.95,
+            "scale": 0.998,
+            "opacity": 0.966
+          },
+          {
+            "index": 4,
+            "delay_ms": 180,
+            "eased": 0.9007,
+            "translate_y_px": 2.78,
+            "scale": 0.994,
+            "opacity": 0.9007
+          },
+          {
+            "index": 5,
+            "delay_ms": 225,
+            "eased": 0.7393,
+            "translate_y_px": 7.3,
+            "scale": 0.9844,
+            "opacity": 0.7393
+          }
+        ],
+        "t_400ms": [
+          {
+            "index": 0,
+            "delay_ms": 0,
+            "eased": 1,
+            "translate_y_px": 0,
+            "scale": 1,
+            "opacity": 1
+          },
+          {
+            "index": 1,
+            "delay_ms": 45,
+            "eased": 1,
+            "translate_y_px": 0,
+            "scale": 1,
+            "opacity": 1
+          },
+          {
+            "index": 2,
+            "delay_ms": 90,
+            "eased": 1,
+            "translate_y_px": 0,
+            "scale": 1,
+            "opacity": 1
+          },
+          {
+            "index": 3,
+            "delay_ms": 135,
+            "eased": 0.9991,
+            "translate_y_px": 0.03,
+            "scale": 0.9999,
+            "opacity": 0.9991
+          },
+          {
+            "index": 4,
+            "delay_ms": 180,
+            "eased": 0.9933,
+            "translate_y_px": 0.19,
+            "scale": 0.9996,
+            "opacity": 0.9933
+          },
+          {
+            "index": 5,
+            "delay_ms": 225,
+            "eased": 0.9738,
+            "translate_y_px": 0.73,
+            "scale": 0.9984,
+            "opacity": 0.9738
+          }
+        ],
+        "t_600ms": [
+          {
+            "index": 0,
+            "delay_ms": 0,
+            "eased": 1,
+            "translate_y_px": 0,
+            "scale": 1,
+            "opacity": 1
+          },
+          {
+            "index": 1,
+            "delay_ms": 45,
+            "eased": 1,
+            "translate_y_px": 0,
+            "scale": 1,
+            "opacity": 1
+          },
+          {
+            "index": 2,
+            "delay_ms": 90,
+            "eased": 1,
+            "translate_y_px": 0,
+            "scale": 1,
+            "opacity": 1
+          },
+          {
+            "index": 3,
+            "delay_ms": 135,
+            "eased": 1,
+            "translate_y_px": 0,
+            "scale": 1,
+            "opacity": 1
+          },
+          {
+            "index": 4,
+            "delay_ms": 180,
+            "eased": 1,
+            "translate_y_px": 0,
+            "scale": 1,
+            "opacity": 1
+          },
+          {
+            "index": 5,
+            "delay_ms": 225,
+            "eased": 1,
+            "translate_y_px": 0,
+            "scale": 1,
+            "opacity": 1
+          }
+        ]
+      }
+    },
+    "shared_morph_sheet": {
+      "type": "damped_spring",
+      "stiffness": 240,
+      "damping": 26,
+      "mass": 1,
+      "collapsed": {
+        "left": 16,
+        "top": 64,
+        "width": 288,
+        "height": 136,
+        "radius": 16
+      },
+      "expanded": {
+        "left": 12,
+        "top": 8,
+        "width": 606,
+        "height": 252,
+        "radius": 20
+      },
+      "keyframes": {
+        "t_0ms": {
+          "t_ms": 0,
+          "progress": 0,
+          "left": 16,
+          "top": 64,
+          "width": 288,
+          "height": 136,
+          "radius": 16,
+          "detail_opacity": 0
+        },
+        "t_200ms": {
+          "t_ms": 200,
+          "progress": 0.8946,
+          "left": 12.42,
+          "top": 13.9,
+          "width": 572.5,
+          "height": 239.78,
+          "radius": 19.58,
+          "detail_opacity": 1
+        },
+        "t_300ms": {
+          "t_ms": 300,
+          "progress": 0.9986,
+          "left": 12.01,
+          "top": 8.08,
+          "width": 605.54,
+          "height": 251.83,
+          "radius": 19.99,
+          "detail_opacity": 1
+        },
+        "t_400ms": {
+          "t_ms": 400,
+          "progress": 1.0073,
+          "left": 11.97,
+          "top": 7.59,
+          "width": 608.32,
+          "height": 252.85,
+          "radius": 20.03,
+          "detail_opacity": 1
+        },
+        "t_600ms": {
+          "t_ms": 600,
+          "progress": 1.0005,
+          "left": 12,
+          "top": 7.97,
+          "width": 606.15,
+          "height": 252.05,
+          "radius": 20,
+          "detail_opacity": 1
+        }
+      }
+    },
+    "action_progress_badge": {
+      "type": "cubic_bezier",
+      "control_points": [
+        0.4,
+        0,
+        0.2,
+        1
+      ],
+      "phases": [
+        {
+          "name": "idle",
+          "range_ms": [
+            0,
+            180
+          ],
+          "width_px": [
+            172,
+            248
+          ],
+          "color": [
+            "#0F172A",
+            "#2563EB"
+          ]
+        },
+        {
+          "name": "validating",
+          "range_ms": [
+            180,
+            440
+          ],
+          "width_px": [
+            248,
+            248
+          ],
+          "color": [
+            "#2563EB",
+            "#2563EB"
+          ]
+        },
+        {
+          "name": "verified",
+          "range_ms": [
+            440,
+            600
+          ],
+          "width_px": [
+            248,
+            200
+          ],
+          "color": [
+            "#2563EB",
+            "#059669"
+          ]
+        }
+      ],
+      "keyframes": {
+        "t_0ms": {
+          "t_ms": 0,
+          "phase": "idle",
+          "width": 172,
+          "ring_progress": 0,
+          "check_progress": 0
+        },
+        "t_200ms": {
+          "t_ms": 200,
+          "phase": "validating",
+          "width": 248,
+          "ring_progress": 0.0145,
+          "check_progress": 0
+        },
+        "t_300ms": {
+          "t_ms": 300,
+          "phase": "validating",
+          "width": 248,
+          "ring_progress": 0.7223,
+          "check_progress": 0
+        },
+        "t_400ms": {
+          "t_ms": 400,
+          "phase": "validating",
+          "width": 248,
+          "ring_progress": 0.986,
+          "check_progress": 0
+        },
+        "t_600ms": {
+          "t_ms": 600,
+          "phase": "verified",
+          "width": 200,
+          "ring_progress": 1,
+          "check_progress": 1
+        }
+      }
+    }
+  }
+}
